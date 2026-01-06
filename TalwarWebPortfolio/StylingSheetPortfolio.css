@@ -1,0 +1,60 @@
+body{
+    background-image: url("bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: white;
+}
+
+nav ul{
+    display: flex;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    border-radius: 25px;
+    opacity: 0.67;
+    }
+
+nav li{
+    flex: 1;
+    }
+
+nav a{
+    display: block;
+    text-align: center;
+    padding: 14px 20px;
+    text-decoration: none;
+    color: white;
+    font-size: 25px;
+    }
+
+nav a:hover{
+    background-color: #222;
+    border-radius: 25px;
+    opacity: 0.67;
+}
+
+img{
+    border-radius: 20px;
+}
+
+.header{
+    color: white;
+}
+
+.paragraph{
+    font-size: 17px;
+    color: white;
+}
+
+button{
+    color: white;
+    background-color: #0f56a3;
+    border-radius: 25px;
+    font-size: 17.5px
+}
+
+.h{
+    font-size: 35px;
+}

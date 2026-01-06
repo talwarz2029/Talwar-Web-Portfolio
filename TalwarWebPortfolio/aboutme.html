@@ -1,0 +1,52 @@
+<!doctype>
+<html>
+<head>
+<title>About Me</title>
+<link rel ="stylesheet" href="StylingSheetPortfolio.css">
+</head>
+<body>
+
+<nav>
+<ul>
+<li><a href="Homepage.html">Home</a></li>
+<li><a href="aboutme.html">About me</a></li>
+<li><a href="projects.html">Projects</a></li>
+<li><a href="contacts_resume.html">Contacts & Resume</a></li>
+</ul>
+</nav>
+<hr>
+
+<center><h1 class="header">All About Me</h1></center>
+
+<center><p class="paragraph">Hi! My name is Zain Talwar, a freshman at GHS with the passion for engineering, dirt biking, cars, and bikes. I have always wanted to learn different<br> coding languages and use them to make cool things. When I am not learning I love to ride my dirt bike or play videogames with friends. I am always<br> interested in bikes and love mountain biking which got me interested in buying my first dirt bike, a 2005 yamaha ttr 125. This contributed to further<br> expanding my engineering skills and knowledge because with owning a dirt bike comes many problems. I also love gaming with friends because it<br> is something I enjoy that is fun, educational, and helps with logical skills. Outside of school and my interests, I am usually spending time with<br> my family. I have three sisters. One is in college, one is a senior at GHS, and my other sister is in middle school. My parents mean a lot to me<br> too. They are always there for me when I'm down and I enjoy spending time with them. I also have a four year old german shepherd named Koda.<br> Koda is a big dog who is curious, energetic, and adorable. I am always looking for oppurtunities to improve my knowledge.<br> Feel Free to check out some of my work below too using the link or the Projects page!</p></center>
+
+<center><button onclick="randomFact()">Click for a fact!</button></center>
+<center><p id="fact"></p></center>
+
+<img>
+<center><img src="yamaha.jpg"></center>
+</img>
+
+<script>
+
+function randomFact(){
+	const randomFact=Math.floor(Math.random()*6)+1;
+	const facts= ["I can do a wheelie on a bike", "My dog is overweight", "I like Mountain Biking", "I play Roblox", "I like 	shoes", "I collect Pokemon cards"];
+	const get=facts[randomFact-1];
+	console.log(get);
+	document.getElementById("fact").innerHTML=get;
+	
+}
+
+
+
+</script>
+
+<nav>
+<ul>
+<li><a href="projects.html">Projects</a></li>
+</ul>
+</nav>
+
+</body>
+</html>

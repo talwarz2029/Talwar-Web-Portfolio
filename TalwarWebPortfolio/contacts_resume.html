@@ -1,0 +1,169 @@
+<!doctype>
+<html>
+<head><title>Contacts_Resume</title>
+<link rel ="stylesheet" href="StylingSheetPortfolio.css">
+<body>
+
+<nav>
+<ul>
+<li><a href="Homepage.html">Home</a></li>
+<li><a href="aboutme.html">About me</a></li>
+<li><a href="projects.html">Projects</a></li>
+<li><a href="contacts_resume.html">Contacts & Resume</a></li>
+</ul>
+</nav>
+<hr>
+
+<style>
+.container {
+	display: flex;
+	gap: 20px;
+	padding: 20px;
+	background-color: blue;
+	padding: 15px;
+	background-image: url("bg.jpg");
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	background-attachment: fixed;
+}
+
+.left .right {
+	flex: 1;
+}
+
+.left {
+	flex: 1;
+	background-color: blue;
+	padding: 10px;
+	background-image: url("bg.jpg");
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	background-attachment: fixed;
+	font-size: 20px;
+	
+}
+
+.right {
+
+	flex: 1;
+	background-color: brown;
+	padding: 15px;
+	background-color: blue;
+	padding: 15px;
+	background-image: url("bg.jpg");
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	background-attachment: fixed;
+	font-size: 17px;
+}
+
+form input:not([type="checkbox"]),
+form textarea,
+form button {
+    display: block;
+    width: 100%;
+}
+
+</style>
+</head>
+<body>
+
+<div class="container">
+  <div class="left">
+	<h2>Contact Info</h2>
+	<p>If you have any other questions about me, feel free to contact me with either of the options below! You can also view my Resume using the button below.</p>
+	
+	<ul>
+	<li>Email: talwarzain72@gmail.com</li>
+	<li>Phone Number: 508-948-7584</a></li>
+	<li><a href="https://www.youtube.com/@TTR_ZAIN">Social Media</a></li>
+	</ul>
+	
+	<center>
+	<button onclick="showContent('left')">Show Resume</button>
+	<div id="left" style="display: none";>
+	<iframe src="https://docs.google.com/document/d/e/2PACX-1vT-xEWLE1cCkrlhDL2Inf31x8CQYbk7BZ3ujm2bJE3ag1tZzKQ0aeUpZo1sv4Yduw/pub?	embedded=true" width= "600" height= "1000"></iframe>
+	</div>
+	</center>
+  
+   </div> <div class="right">
+
+<h1>Contact Form</h1>
+
+<form>
+<label for="Fname">First Name:</label>
+<input type="text" id="Fname" name="Fname">
+
+<label for="Lname">Last Name:</label>
+<input type="text" id="Lname" name="Lname">
+ 
+
+<label for="email">Email:</label>&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp
+<input type="text" id="email" name="email">
+
+<h3>Occupation</h3>
+<label for="check">Student:</label>&nbsp&nbsp&nbsp
+<input type="checkbox" name="occupation" id="Student">
+
+<br>
+
+<label for="check">Educator:</label>&nbsp
+<input type="checkbox" name="occupation" id="Educator">
+
+<br>
+
+<label for="check">Recruiter:</label>&nbsp
+<input type="checkbox" name="occupation" id="Recruiter">
+
+<br>
+
+<label for="check">Other:</label>&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp
+<input type="checkbox" name="occupation" id="Other">
+
+<br>
+
+<label for="other"></label>
+<textarea id="other" name="other"></textarea>
+
+<h3>Comments & Concerns:</h3>
+<label for="comments"></label>
+<textarea id="comments" name="comments" rows="4" cols="30"></textarea>
+
+<br>
+
+<button type="button" onclick="showMessage()">Submit</button>
+
+</div>
+</form>
+<script>
+function showMessage()
+{
+	alert("Thank You");
+}
+
+function displayForm()
+{
+	var formC = document.getElementById("begin");
+	formC.style.display="block";
+	
+}
+
+function showContent(id)
+	{
+	const sections = document.querySelectorAll('div[id]');
+	sections.forEach(section => {
+	 if (section.id !== "") section.style.display = "none";
+	});
+
+	
+	const selected = document.getElementById(id)
+	if (selected) selected.style.display = "block";
+	}
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!doctype>
+<html>
+<head><title>Projects</title>
+<link rel ="stylesheet" href="StylingSheetPortfolio.css">
+</head>
+<body>
+
+<nav>
+<ul>
+<li><a href="Homepage.html">Home</a></li>
+<li><a href="aboutme.html">About me</a></li>
+<li><a href="projects.html">Projects</a></li>
+<li><a href="contacts_resume.html">Contacts & Resume</a></li>
+</ul>
+</nav>
+<hr>
+
+<center>
+<button onclick="showContent('project1')">3D Puzzle Cube</button>
+<button onclick="showContent('project2')">HTML Resturant Page</button>
+<button onclick="showContent('project3')">3D Pencil Holder</button>
+<button onclick="showContent('project4')">HTML Japan Page</button>
+<button onclick="showContent('project5')">HTML Bike Shop Page</button>
+<button onclick="showContent('project6')">Spanish Cooking Video</button>
+</center>
+
+<div id="project1" style="display: none";>This project is a 3D modeled puzzle cube. I chose this because I have a passion for 3D printing and 3D modeling, which this can showcase. This was a project from one of my favorite subjects, TechEd.
+<center><iframe src="cube.png" width ="400" height ="300"></iframe></center>
+</div>
+
+<div id="project2" style="display: none";>I made this restaurant page for an assignment, and I wanted to include this because it was very well made, and I took a long time on it. I am proud of this and would like to showcase it. It was from my favorite class this year, HTML and JavaScript.
+<center><iframe width ="1000" height ="480" src="TalwarResturant.html"></iframe><center>
+</div>
+
+<div id="project3" style="display: none";>This is a pencil holder I 3d modeled, which I am going to include because it shows that I am interested in the topic of 3d printing, and this was one of my first complex models made. This was also a project from one of my favorite subjects, TechEd.
+<center><iframe width="350" height ="250" src="holder.png"></iframe></center>
+</div>
+
+<div id="project4" style="display: none;">Another project I am proud of from HTML and Java was a Japan webpage, and I like it because it was one of my first pages that I made, so it is important to me.
+<center><iframe src="Japan.html" width ="1000" height ="480"></iframe></center>
+</div>
+
+<div id="project5" style="display: none";>Another project I am proud to show is the bicycle shop, because it was the first time I made a table with colors, which further expanded my coding knowledge, which also helped me make more websites. This was from HTML and JavaScript.
+<center><iframe src="TalwarBicyle.html" width ="1000" height ="480"></iframe></center>
+</div>
+
+<div id="project6" style="display: none";>This video is important because it was a Spanish extra-credit video, and I enjoyed making it with friends. It is an important accomplishment because it showcases my skills in recording, culinary, and editing.
+<center>
+<video width= "1000" controls>
+<source src= "SpanishVideo.mp4" type= "Video/mp4">
+</video>
+</center>
+</div>
+
+</body>
+<script>
+	function showContent(id)
+	{
+	const sections = document.querySelectorAll('div[id]');
+	sections.forEach(section => {
+	 if (section.id !== "") section.style.display = "none";
+	});
+
+	
+	const selected = document.getElementById(id)
+	if (selected) selected.style.display = "block";
+	}
+</script>
+</html>

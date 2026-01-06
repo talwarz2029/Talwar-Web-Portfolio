@@ -1,0 +1,42 @@
+ <!doctype>
+<html>
+<head>
+<title>Home Page</title>
+<link rel ="stylesheet" href="StylingSheetPortfolio.css">
+</head>
+<body onload="getName()">
+
+<nav>
+<ul>
+<li><a href="Homepage.html">Home</a></li>
+<li><a href="aboutme.html">About me</a></li>
+<li><a href="projects.html">Projects</a></li>
+<li><a href="contacts_resume.html">Contacts & Resume</a></li>
+</ul>
+</nav>
+<hr>
+
+<script>
+function getName()
+{
+	let name=prompt("What is your name?");
+	alert("Welcome to my page " + name + "!");
+	document.getElementById("namer").innerHTML = "Welcome to my page " + name + "!";
+}
+
+</script>
+<center>
+
+<br>
+<br>
+<br>
+
+<h1 class="h" id="namer">Welcome</h1>
+<h3>Check out the other pages!</h3>
+
+<img src="ttr.jpg">
+
+</center>
+
+</body>
+</html>

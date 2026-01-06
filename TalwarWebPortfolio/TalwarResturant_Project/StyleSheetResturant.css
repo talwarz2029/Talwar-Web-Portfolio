@@ -1,0 +1,42 @@
+body{
+	background-color: #adacac;
+
+
+nav ul{
+    display: flex;
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    background-color: #444;
+    }
+nav li{
+    flex: 1;
+    }
+nav a{
+    display: block;
+    text-align: center;
+    padding: 14px 20px;
+    text-decoration: none;
+    color: white;
+    font-size: 25px;
+    }
+nav a:hover{
+background-color: #222;
+}
+
+}
+header{
+  background-color: #666565;
+  color: white;
+  text-align: center;
+  padding: 1px;
+  font-family:"Courier New";
+  font-size: 20px;
+}
+main{
+  font-family:"Courier New";
+  font-size: 25px;
+}
+table{
+  font-family:"Courier New";
+  font-size: 20px;
